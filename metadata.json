@@ -1,0 +1,5 @@
+{
+  "name": "Embiggen Your Eyes",
+  "description": "An interactive explorer for the NASA International Space Apps Challenge, allowing users to browse authentic NASA imagery.",
+  "requestFramePermissions": []
+}
